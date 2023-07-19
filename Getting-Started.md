@@ -1,0 +1,1 @@
+This page serves as a guide for getting started with the fds_isochrones plugin for QGIS. It covers importation of FDS outputs to create contours and basic steps to animate these contours.
