@@ -29,3 +29,4 @@ The plugin should now be available in your `Processing Toolbox`
 
 ![plugin_install](https://github.com/ericvmueller/fds_isochrones/assets/13366803/8bf80250-51ce-4939-8db8-76109aaad986)
 
+See the [Getting Started guide](https://github.com/ericvmueller/fds_isochrones/wiki/Getting-Started) for an introduction to using the plugin.
