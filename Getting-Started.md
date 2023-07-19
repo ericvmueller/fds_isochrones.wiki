@@ -13,7 +13,7 @@ The plugin will read the values from the slice output and convert these to isoch
 
 To use the fds_isochrones plugin in QGIS, make sure you have first installed it following [these steps](https://github.com/ericvmueller/fds_isochrones/wiki/Installation). You should then be able to load it from the `Processing Toolbox` and see a window which looks like this:
 
-![Screenshot 2023-07-19 at 11 18 38 AM](https://github.com/ericvmueller/fds_isochrones/assets/13366803/bd9bda6f-a4e1-4f0c-9440-89bb900658f1)
+![Screenshot 2023-07-19 at 11 35 30 AM](https://github.com/ericvmueller/fds_isochrones/assets/13366803/bfe28a24-df87-48c5-ba19-53dd3b627900)
 
 The plugin takes the following inputs:
 * **FDS case identifier (CHID)**: Name given to the FDS case.
