@@ -13,7 +13,7 @@ $ cd ~/Library/Application Support/QGIS/QGIS3/profiles/default/python/
 $ mkdir plugins
 ```
 
-### 1. Clone the repository
+### 2. Clone the repository
 ```
 $ cd ~/Library/Application Support/QGIS/QGIS3/profiles/default/python/plugins/
 $ git clone git@github.com:ericvmueller/fds_isochrones.git
