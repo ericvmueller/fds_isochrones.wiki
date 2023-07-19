@@ -10,10 +10,11 @@ The plugin will read the values from the slice output and convert these to isoch
 * `TIME OF ARRIVAL`
 
 ## Using the plugin
+### Inputs
 
 To use the fds_isochrones plugin in QGIS, make sure you have first installed it following [these steps](https://github.com/ericvmueller/fds_isochrones/wiki/Installation). You should then be able to load it from the `Processing Toolbox` and see a window which looks like this:
 
-![Screenshot 2023-07-19 at 11 35 30 AM](https://github.com/ericvmueller/fds_isochrones/assets/13366803/bfe28a24-df87-48c5-ba19-53dd3b627900)
+![Screenshot 2023-07-19 at 11 36 50 AM](https://github.com/ericvmueller/fds_isochrones/assets/13366803/0dda5114-1307-4c0c-bc18-ec3235093c03)
 
 The plugin takes the following inputs:
 * **FDS case identifier (CHID)**: Name given to the FDS case.
@@ -25,3 +26,8 @@ The plugin takes the following inputs:
 * **Ignition time**: Date and time of ignition/start of simulation. Used to animate the isochrones in QGIS, but can always be added or modified once they are created.
 * **Save FDS sample points as temporary layer**: Mostly used for debugging, this creates a vector layer of arrival time points at each FDS grid locations (this layer is then used to draw the isochrones).
 * **Output layer**: Location to save the output of the plugin. If not specified, the output will be added as a temporary layer and can be saved later.
+
+### Outputs and animation
+After running the plugin, the isochrones should be added to the project layers and look something like this:
+
+![Screenshot 2023-07-19 at 11 38 10 AM](https://github.com/ericvmueller/fds_isochrones/assets/13366803/c16ad5c6-9b1f-4ca1-88c9-b0b634a9157a)
