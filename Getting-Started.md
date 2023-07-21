@@ -17,15 +17,17 @@ To use the fds_isochrones plugin in QGIS, make sure you have first installed it 
 ![Screenshot 2023-07-19 at 11 36 50 AM](https://github.com/ericvmueller/fds_isochrones/assets/13366803/0dda5114-1307-4c0c-bc18-ec3235093c03)
 
 The plugin takes the following inputs:
-* **FDS case identifier (CHID)**: Name given to the FDS case.
-* **Working directory**: Location of the FDS case (including *.out, *.smv, and *.slcf files).
-* **CRS for FDS run**: Coordinate reference system FDS case was run in. This determines how the domain `XB` values correspond to an extent on the globe.
-* **AGL Slice QUANTITY**: Output `QUANTITY` from FDS simulation, as described above.
-* **Threshold QUANTITY**: Value of `QUANTITY` which is indicative of fire arrival. For `LEVEL SET VALUE` this is 0. For `TIME OF ARRIVAL` it is not needed.
-* **Contour intervals**: Interval between isochrones drawn in QGIS (in seconds). Does not need to correspond to the output frequency of the slice file in FDS (`DT_SLCF`).
-* **Ignition time**: Date and time of ignition/start of simulation. Used to animate the isochrones in QGIS, but can always be added or modified once they are created.
-* **Save FDS sample points as temporary layer**: Mostly used for debugging, this creates a vector layer of arrival time points at each FDS grid locations (this layer is then used to draw the isochrones).
-* **Output layer**: Location to save the output of the plugin. If not specified, the output will be added as a temporary layer and can be saved later.
+| | |
+|-------|-------------|
+|**FDS case identifier (CHID)**| Name given to the FDS case.|
+|**Working directory**| Location of the FDS case (including *.out, *.smv, and *.slcf files).|
+|**CRS for FDS run**| Coordinate reference system FDS case was run in. This determines how the domain `XB` values correspond to an extent on the globe.|
+|**AGL Slice QUANTITY**| Output `QUANTITY` from FDS simulation, as described above.|
+|**Threshold QUANTITY**| Value of `QUANTITY` which is indicative of fire arrival. For `LEVEL SET VALUE` this is 0. For `TIME OF ARRIVAL` it is not needed.|
+|**Contour intervals**| Interval between isochrones drawn in QGIS (in seconds). Does not need to correspond to the output frequency of the slice file in FDS (`DT_SLCF`).|
+|**Ignition time**| Date and time of ignition/start of simulation. Used to animate the isochrones in QGIS, but can always be added or modified once they are created.|
+|**Save FDS sample points as temporary layer**| Mostly used for debugging, this creates a vector layer of arrival time points at each FDS grid locations (this layer is then used to draw the isochrones).|
+|**Output layer**| Location to save the output of the plugin. If not specified, the output will be added as a temporary layer and can be saved later.|
 
 ### Outputs and animation
 After running the plugin, the isochrones should be added to the project layers and look something like this:
