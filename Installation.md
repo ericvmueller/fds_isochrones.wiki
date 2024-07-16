@@ -23,7 +23,7 @@ $ git clone git@github.com:ericvmueller/fds_isochrones.git
 if QGIS is open, close it and reopen;
 open the Plugin Manager by clicking on Plugins > Manage and Install Plugins;
 select the Installed option in the Plugin Manager dialog;
-find the qgis2fds plugin and enable it by checking the box.
+find the fds isochrones plugin and enable it by checking the box.
 
 The plugin should now be available in your `Processing Toolbox`
 
