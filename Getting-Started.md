@@ -1,6 +1,6 @@
 ## Background
 
-This plugin is designed to import and display isochrones (contours of fire progression) from FDS simulations in QGIS. It therefore requires that an FDS simulation has been run (see the [qgis2fds](https://github.com/firetools/qgis2fds) plugin for an example of how to setup an FDS simulation in QGIS). To track the fire progression, the plugin requires that FDS outputs are stored in a terrain following slice file. In your FDS file, this would looks something like:
+This plugin is designed to import and display isochrones (contours of fire progression) from FDS simulations in QGIS. It therefore requires that an FDS simulation has been run (see the [qgis2fds](https://github.com/firetools/qgis2fds) plugin for an example of how to setup an FDS simulation in QGIS). To track the fire progression, the plugin requires that FDS outputs are stored in a terrain-following slice file. In your FDS file, this would looks something like:
 ```
 &SLCF AGL_SLICE=5. QUANTITY='TIME OF ARRIVAL' /
 ```
